@@ -1,0 +1,13 @@
+{
+  "name": "guess-number-zeromq",
+  "version": "1.0.0",
+  "private": true,
+  "description": "КТ: Угадай число — Node.js и ZeroMQ REQ/REP",
+  "type": "commonjs",
+  "scripts": {
+    "server": "node game-server.js",
+    "client": "node game-client.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": { "zeromq": "^6.0.0" }
+}
